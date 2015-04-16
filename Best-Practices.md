@@ -17,7 +17,7 @@ Our hope is that users of the ResearchKit framework will contribute new modules
 (surveys, active tasks, data visualizations, etc.) back to the
 community so that researchers around the world can leverage these
 both for new studies and to simplify reproducing the results that
-others have reported. See [Contributing].
+others have reported. See [Contributing](../../blob/master/CONTRIBUTING.md).
 
 If you would like to see new features but don't have the resources to
 build and contribute them yourself, do file a bug in our issue tracker
