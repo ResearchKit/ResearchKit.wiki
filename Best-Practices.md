@@ -124,6 +124,36 @@ The flip side of privacy is data security.
   can be used to encrypt data before transmission.
 
 
+Accessibility
+--------
+
+Apple builds products to be accessible to people with disabilities by default, 
+and the ResearchKit framework should meet this standard. While certain tasks 
+and activities and their corresponding results might be more relevant to perform 
+and view by sighted users, or users with certain diseases, it is important that 
+all UI can be explored and navigated using VoiceOver, Apple’s built-in screen 
+reader for the blind. Failing on this promise could leave users stuck in areas 
+of ResearchKit apps that are inaccessible, or even make them unwilling to consent 
+to relevant studies, because of insecurity caused by inaccessibility.
+
+As a minimum, when adding new UI to the ResearchKit framework, follow these steps:
+
+* All UI elements should be reachable with VoiceOver enabled, and have proper 
+accessibility labels. 
+
+* Add accessibility hints and traits to describe UI elements whose purposes might 
+be difficult to describe with just a label.
+
+* Actions such as tapping, swiping and other interaction with UI elements, should be 
+possible to perform with VoiceOver enabled.
+
+* When possible, follow the accessibility conventions and patterns embraced by 
+Apple's own apps.
+
+Refer to the [Accessibility Programming Guide for iOS](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/iPhoneAccessibility/Introduction/Introduction.html) 
+for more detailed information.
+
+
 Software development
 --------------------
 
